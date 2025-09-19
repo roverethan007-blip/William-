@@ -1,0 +1,156 @@
+/* الخط العام */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'ArcadeClassic', sans-serif;
+  color: #fff;
+  background: #000;
+  overflow-x: hidden;
+  text-align: center;
+}
+
+/* الخلفية كصورة */
+.background-img {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;          
+  height: auto;         
+  max-height: 100vh;    
+  z-index: -1;
+}
+
+/* العنوان */
+.title {
+  font-size: 4em;
+  margin-top: 100px;
+  color: #b19cd9;
+  text-shadow: 0 0 10px #b19cd9, 0 0 20px #6a0dad;
+}
+
+/* الأزرار */
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 25px; /* تقليل التباعد */
+  margin-top: 50px;
+}
+
+button {
+  font-family: 'ArcadeClassic', sans-serif;
+  font-size: 1.1em;  /* حجم مناسب */
+  padding: 10px 25px;
+  color: #fff;
+  background: transparent;
+  border: 2px solid #b19cd9;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-shadow: 0 0 5px #b19cd9;
+}
+
+button:hover {
+  background: #6a0dad;
+  box-shadow: 0 0 12px #b19cd9;
+}
+
+/* GIF أسفل يمين */
+.corner-gif {
+  position: fixed;
+  bottom: 15px;
+  right: 15px;
+  width: 80px;
+  height: auto;
+}
+
+/* الأقسام */
+section {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 50px;
+}
+
+#home {
+  background: rgba(0, 0, 0, 0.6);
+}
+
+#contact {
+  background: rgba(0, 0, 0, 0.7);
+}
+
+/* النص */
+.home-text {
+  word-spacing: 5px;
+  line-height: 2;
+  font-size: 1.3em;
+}
+
+/* روابط Contact أسفل جملة Contact Me */
+.contact-links {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 15px;
+}
+
+.contact-links a {
+  font-family: 'ArcadeClassic', sans-serif;
+  font-size: 1.3em;
+  color: #b19cd9;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.contact-links a:hover {
+  color: #fff;
+  text-shadow: 0 0 10px #b19cd9;
+}
+
+/* Popup About Me */
+.popup {
+  display: none;
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0,0,0,0.85);
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.popup-content {
+  background: #111;
+  border: 2px solid #b19cd9;
+  padding: 30px;
+  max-width: 400px;
+  text-align: center;
+  color: #fff;
+  font-size: 1.1em;
+  text-shadow: 0 0 5px #b19cd9;
+  box-shadow: 0 0 15px #6a0dad;
+  border-radius: 10px;
+}
+
+.warning-text {
+  word-spacing: 5px;
+  line-height: 1.8;
+}
+
+.popup-content button {
+  margin-top: 20px;
+  padding: 10px 20px;
+  background: transparent;
+  border: 2px solid #b19cd9;
+  color: #fff;
+  cursor: pointer;
+  font-family: 'ArcadeClassic', sans-serif;
+}
+
+.popup-content button:hover {
+  background: #6a0dad;
+  box-shadow: 0 0 10px #b19cd9;
+}
